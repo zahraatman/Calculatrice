@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Calculator</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    .calculator {
+      background-color: #222;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+      width: 400px;
+      max-width: 90%;
+    }
+
+    .display {
+      background-color: #000;
+      color: #0f0;
+      font-size: 2rem;
+      text-align: right;
+      padding: 15px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+      min-height: 50px;
+    }
+
+    .buttons {
+      display: grid;
+      gap: 10px;
+    }
+
+    /* 🖥️ Desktop layout: 4 columns */
+    @media (min-width: 600px) {
+      .buttons {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* 📱 Mobile layout: 3 columns */
+    @media (max-width: 599px) {
+      .buttons {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .button {
+      background-color: #444;
+      color: white;
+      padding: 20px;
+      font-size: 1.5rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      background-color: #666;
+    }
+
+    .button.equal {
+      background-color: #28a745;
+    }
+
+    .button.clear {
+      background-color: #dc3545;
+    }
+  </style>
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">0</div>
+    <div class="buttons">
+      <button class="button clear">C</button>
+      <button class="button">±</button>
+      <button class="button">%</button>
+      <button class="button">/</button>
+      <button class="button">7</button>
+      <button class="button">8</button>
+      <button class="button">9</button>
+      <button class="button">*</button>
+      <button class="button">4</button>
+      <button class="button">5</button>
+      <button class="button">6</button>
+      <button class="button">-</button>
+      <button class="button">1</button>
+      <button class="button">2</button>
+      <button class="button">3</button>
+      <button class="button">+</button>
+      <button class="button">0</button>
+      <button class="button">.</button>
+      <button class="button equal">=</button>
+    </div>
+  </div>
+</body>
+</html>
